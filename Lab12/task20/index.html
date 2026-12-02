@@ -1,0 +1,131 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Учебный портал с авторизацией и ролями пользователей">
+    <title>EduPortal — Учебный портал</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="app.js" defer></script>
+</head>
+<body>
+
+<header class="header">
+    <div class="container header-content">
+        <a href="#" class="logo">🎓 EduPortal</a>
+        <span class="header-subtitle">Учебный портал</span>
+    </div>
+</header>
+
+<main class="container main">
+
+    <section class="login-card" id="loginSection">
+        <div class="login-icon">🎓</div>
+        <h1>Добро пожаловать!</h1>
+        <p class="subtitle">Войдите в учебный портал</p>
+
+        <form id="loginForm">
+            <div class="form-group">
+                <label for="username">Логин</label>
+                <input
+                    type="text"
+                    id="username"
+                    placeholder="Введите логин"
+                    autocomplete="username"
+                    required
+                >
+            </div>
+
+            <div class="form-group">
+                <label for="password">Пароль</label>
+                <input
+                    type="password"
+                    id="password"
+                    placeholder="Введите пароль"
+                    autocomplete="current-password"
+                    required
+                >
+            </div>
+
+            <p class="message" id="loginMessage" role="alert"></p>
+
+            <button type="submit" class="btn btn-primary" id="loginButton">
+                Войти
+            </button>
+        </form>
+
+        <div class="demo-info">
+            <strong>Тестовые аккаунты</strong>
+            <p>Студент: student / Student123!</p>
+            <p>Преподаватель: teacher / Teacher123!</p>
+        </div>
+    </section>
+
+    <section class="dashboard hidden" id="dashboardSection">
+
+        <div class="welcome-card">
+            <div>
+                <span class="status">● Авторизация успешна</span>
+                <h1>Здравствуйте, <span id="userName"></span>!</h1>
+                <p id="userRole"></p>
+            </div>
+
+            <button class="btn btn-logout" id="logoutButton">
+                Выйти
+            </button>
+        </div>
+
+        <section class="session-card">
+            <h2>⏳ Время сессии</h2>
+            <p>До автоматического завершения сессии:</p>
+            <strong id="sessionTimer">Загрузка...</strong>
+        </section>
+
+        <section class="content-card">
+            <h2>📚 Учебный раздел</h2>
+            <p>Добро пожаловать в защищённую часть учебного портала.</p>
+            <div id="studentContent" class="role-content hidden">
+                <h3>Личный кабинет студента</h3>
+                <p>Здесь доступны учебные материалы, расписание и задания.</p>
+            </div>
+            <div id="teacherContent" class="role-content hidden">
+                <h3>Кабинет преподавателя</h3>
+                <p>Здесь доступны управление курсами и просмотр учебной информации.</p>
+            </div>
+        </section>
+
+        <section class="content-card admin-card hidden" id="adminSection">
+            <h2>🛡️ Управление учебным порталом</h2>
+            <p>Этот раздел доступен только преподавателю.</p>
+
+            <button class="btn btn-primary" id="adminButton">
+                Открыть защищённые данные
+            </button>
+
+            <p id="adminMessage" class="message" role="status"></p>
+            <div id="adminData"></div>
+        </section>
+
+        <section class="security-card">
+            <h2>🔐 Безопасность аккаунта</h2>
+            <p>Вы можете завершить все активные сессии своего аккаунта.</p>
+
+            <button class="btn btn-danger" id="logoutAllButton">
+                Выйти со всех устройств
+            </button>
+
+            <p id="securityMessage" class="message" role="status"></p>
+        </section>
+
+    </section>
+
+</main>
+
+<footer class="footer">
+    <p>Лабораторная работа №12 | Задача №20</p>
+    <p>Аутентификация, роли пользователей и управление сессиями</p>
+</footer>
+
+</body>
+</html>

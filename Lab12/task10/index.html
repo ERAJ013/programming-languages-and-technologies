@@ -1,0 +1,153 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Сервис управления личными задачами">
+    <title>TaskManager — Мои задачи</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="app.js" defer></script>
+</head>
+<body>
+
+<header class="header">
+    <div class="container header-content">
+        <a href="#" class="logo">✓ TaskManager</a>
+        <span class="header-subtitle">Управляй своими задачами</span>
+    </div>
+</header>
+
+<main class="container main">
+
+    <section class="login-card" id="loginSection">
+        <div class="login-icon">🔐</div>
+        <h1>Добро пожаловать!</h1>
+        <p class="subtitle">Войдите в свой аккаунт</p>
+
+        <form id="loginForm">
+            <div class="form-group">
+                <label for="username">Логин</label>
+                <input
+                    type="text"
+                    id="username"
+                    placeholder="Введите логин"
+                    autocomplete="username"
+                    required
+                >
+            </div>
+
+            <div class="form-group">
+                <label for="password">Пароль</label>
+                <input
+                    type="password"
+                    id="password"
+                    placeholder="Введите пароль"
+                    autocomplete="current-password"
+                    required
+                >
+            </div>
+
+            <p class="message" id="loginMessage" role="alert"></p>
+
+            <button type="submit" class="btn btn-primary" id="loginButton">
+                Войти
+            </button>
+        </form>
+
+        <div class="demo-info">
+            <strong>Тестовые аккаунты</strong>
+            <p>student1 / Student123!</p>
+            <p>student2 / Student456!</p>
+        </div>
+    </section>
+
+    <section class="dashboard hidden" id="dashboardSection">
+
+        <div class="welcome-card">
+            <div>
+                <span class="status">● Вы вошли в систему</span>
+                <h1>Привет, <span id="userName"></span>!</h1>
+                <p>Добро пожаловать в личный список задач.</p>
+            </div>
+
+            <button class="btn btn-logout" id="logoutButton">
+                Выйти
+            </button>
+        </div>
+
+        <div class="stats">
+            <div class="stat-card">
+                <span>Всего задач</span>
+                <strong id="totalTasks">0</strong>
+            </div>
+
+            <div class="stat-card">
+                <span>Выполнено</span>
+                <strong id="completedTasks">0</strong>
+            </div>
+
+            <div class="stat-card">
+                <span>В процессе</span>
+                <strong id="pendingTasks">0</strong>
+            </div>
+        </div>
+
+        <div class="task-card">
+            <h2>➕ Добавить новую задачу</h2>
+
+            <form id="taskForm">
+                <div class="form-group">
+                    <label for="taskTitle">Название задачи</label>
+                    <input
+                        type="text"
+                        id="taskTitle"
+                        placeholder="Например: Выполнить лабораторную работу"
+                        maxlength="120"
+                        required
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="taskDescription">Описание</label>
+                    <textarea
+                        id="taskDescription"
+                        placeholder="Описание задачи..."
+                        maxlength="1000"
+                        rows="3"
+                    ></textarea>
+                </div>
+
+                <button type="submit" class="btn btn-primary">
+                    Добавить задачу
+                </button>
+            </form>
+
+            <p class="message" id="taskMessage" role="alert"></p>
+        </div>
+
+        <div class="task-card">
+            <div class="tasks-heading">
+                <h2>📋 Мои задачи</h2>
+
+                <button class="btn btn-refresh" id="refreshButton">
+                    Обновить
+                </button>
+            </div>
+
+            <div id="tasksList" class="tasks-list">
+                <p class="empty-state">Загрузка задач...</p>
+            </div>
+        </div>
+
+    </section>
+
+</main>
+
+<footer class="footer">
+    <p>Лабораторная работа №12 | Задача №9</p>
+    <p>Сервис задач — аутентификация и защита пользовательских данных</p>
+</footer>
+
+</body>
+</html>

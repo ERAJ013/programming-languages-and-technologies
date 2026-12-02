@@ -1,0 +1,161 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f4f6f9;
+    margin: 0;
+    padding: 2rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.container {
+    background: #ffffff;
+    padding: 2rem;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+    width: 100%;
+    max-width: 500px;
+}
+
+h2 {
+    margin-top: 0;
+    color: #1e293b;
+    text-align: center;
+}
+
+.form-group {
+    margin-bottom: 1rem;
+}
+
+label {
+    display: block;
+    margin-bottom: 0.3rem;
+    font-weight: 600;
+    color: #475569;
+    font-size: 0.9rem;
+}
+
+input {
+    width: 100%;
+    padding: 0.65rem;
+    box-sizing: border-box;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font-size: 1rem;
+}
+
+input:focus {
+    outline: none;
+    border-color: #3b82f6;
+    box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.15);
+}
+
+.btn-group {
+    display: flex;
+    gap: 10px;
+    margin-top: 1rem;
+}
+
+button {
+    flex: 1;
+    padding: 0.7rem;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: white;
+    transition: background-color 0.2s;
+}
+
+.income-btn {
+    background-color: #10b981;
+}
+.income-btn:hover {
+    background-color: #059669;
+}
+
+.expense-btn {
+    background-color: #ef4444;
+}
+.expense-btn:hover {
+    background-color: #dc2626;
+}
+
+.balance-card {
+    background: #e2e8f0;
+    padding: 1rem;
+    border-radius: 8px;
+    text-align: center;
+    margin-top: 1.5rem;
+}
+
+.balance-card h3 {
+    margin: 0;
+    color: #334155;
+}
+
+.history-section {
+    margin-top: 1.5rem;
+}
+
+.history-section h4 {
+    margin-bottom: 0.5rem;
+    color: #334155;
+}
+
+#transactionsList {
+    list-style: none;
+    padding: 0;
+    max-height: 150px;
+    overflow-y: auto;
+    margin: 0;
+    border: 1px solid #e2e8f0;
+    border-radius: 6px;
+}
+
+#transactionsList li {
+    padding: 0.5rem 0.75rem;
+    border-bottom: 1px solid #f1f5f9;
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.9rem;
+}
+
+#transactionsList li.income {
+    color: #059669;
+}
+
+#transactionsList li.expense {
+    color: #dc2626;
+}
+
+.empty-item {
+    color: #94a3b8;
+    text-align: center;
+    justify-content: center !important;
+}
+
+#messageBox {
+    margin-top: 1rem;
+    padding: 0.75rem;
+    border-radius: 6px;
+    font-size: 0.9rem;
+    text-align: center;
+    display: none;
+}
+
+#messageBox.error {
+    display: block;
+    background-color: #fee2e2;
+    color: #991b1b;
+    border: 1px solid #fca5a5;
+}
+
+#messageBox.success {
+    display: block;
+    background-color: #ecfdf5;
+    color: #065f46;
+    border: 1px solid #a7f3d0;
+}

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Калькулятор бюджета (Лабораторная работа №10)</title>
+    <link rel="stylesheet" href="./styles/style.css">
+</head>
+<body>
+    <div class="container">
+        <h2>Калькулятор бюджета</h2>
+        
+        <div class="form-group">
+            <label for="description">Описание транзакции:</label>
+            <input id="description" type="text" placeholder="Например: Зарплата или Обед">
+        </div>
+        
+        <div class="form-group">
+            <label for="amount">Сумма (положительное — доход, отрицательное — расход):</label>
+            <input id="amount" type="number" placeholder="Например: 50000 или -2000">
+        </div>
+        
+        <div class="btn-group">
+            <button id="addIncomeBtn" class="income-btn">Добавить доход</button>
+            <button id="addExpenseBtn" class="expense-btn">Добавить расход</button>
+        </div>
+        
+        <div class="balance-card">
+            <h3>Текущий баланс: <span id="balanceAmount">0 ₸</span></h3>
+        </div>
+
+        <div class="history-section">
+            <h4>История операций:</h4>
+            <ul id="transactionsList">
+                <li class="empty-item">Операций пока нет</li>
+            </ul>
+        </div>
+        
+        <div id="messageBox" aria-live="polite"></div>
+    </div>
+
+    <!-- Точка входа ES-модуля -->
+    <script type="module" src="./src/main.js"></script>
+</body>
+</html>

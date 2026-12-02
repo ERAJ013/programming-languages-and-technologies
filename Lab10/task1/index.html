@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Модульный калькулятор скидок (Лабораторная работа №10)</title>
+    <link rel="stylesheet" href="./styles/style.css">
+</head>
+<body>
+    <div class="container">
+        <h2>Калькулятор скидки</h2>
+        
+        <div class="input-group">
+            <label for="price">Цена товара (тнг):</label>
+            <input id="price" type="number" placeholder="Например: 5000">
+        </div>
+        
+        <div class="input-group">
+            <label for="discount">Скидка (%):</label>
+            <input id="discount" type="number" placeholder="Например: 20">
+        </div>
+        
+        <button id="calculateBtn">Рассчитать скидку</button>
+        
+        <div id="result" aria-live="polite">Введите данные для расчета</div>
+    </div>
+
+    <!-- Точка входа с типом module -->
+    <script type="module" src="./src/main.js"></script>
+</body>
+</html>

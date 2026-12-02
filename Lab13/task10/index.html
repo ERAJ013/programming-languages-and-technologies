@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Вариант 8 — Система заказов</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="app">
+        <h1>Система заказов</h1>
+        <p class="meta">Вариант №8 • Очередь (FIFO) • Якубов Исмоил, ИС 25-22</p>
+
+        <section class="panel">
+            <h2>Новый заказ в очередь</h2>
+            <div class="row">
+                <input type="text" id="orderNumber" placeholder="Номер заказа (например, ORD-101)">
+                <input type="text" id="orderCustomer" placeholder="Клиент или описание заказа">
+                <button type="button" id="addOrderBtn">Добавить</button>
+            </div>
+        </section>
+
+        <section class="panel">
+            <h2>Управление очередью</h2>
+            <div class="actions">
+                <button type="button" id="serveOrderBtn" class="success">Выдать первый заказ</button>
+                <button type="button" id="reportBtn" class="ghost">Отчёт об оставшихся</button>
+            </div>
+            <div class="row mt-12">
+                <input type="text" id="searchOrderInput" placeholder="Поиск заказа по номеру...">
+                <button type="button" id="findOrderBtn" class="ghost">Найти</button>
+            </div>
+            <div id="searchResult" class="result-box"></div>
+        </section>
+
+        <section class="panel">
+            <div class="panel-head">
+                <h2>Текущая очередь заказов</h2>
+                <span id="queueCount" class="badge">В очереди: 0</span>
+            </div>
+            <ul id="ordersQueueList" class="queue-list"></ul>
+            <p id="emptyQueueText" class="empty">Очередь заказов пуста.</p>
+        </section>
+
+        <section class="panel">
+            <h2>Отчёт об оставшихся заказах</h2>
+            <pre id="reportBox" class="report-box">Нажмите «Отчёт об оставшихся», чтобы сформировать сводку.</pre>
+        </section>
+
+        <div id="statusBox" class="status" aria-live="polite"></div>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>

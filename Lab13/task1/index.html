@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Вариант 3 — Каталог книг</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="app">
+        <h1>Каталог книг</h1>
+        <p class="meta">Вариант №3 • Список (list) • Якубов Исмоил, ИС 25-22</p>
+
+        <section class="panel">
+            <h2>Добавить книгу</h2>
+            <div class="row">
+                <input type="text" id="bookTitle" placeholder="Название книги">
+                <button type="button" id="addBtn">Добавить</button>
+            </div>
+        </section>
+
+        <section class="panel">
+            <h2>Поиск по подстроке</h2>
+            <div class="row">
+                <input type="text" id="searchQuery" placeholder="Введите часть названия...">
+                <button type="button" id="clearSearchBtn" class="ghost">Сбросить</button>
+            </div>
+        </section>
+
+        <section class="panel">
+            <div class="panel-head">
+                <h2>Список книг</h2>
+                <span id="totalBadge" class="badge">Всего: 0</span>
+            </div>
+            <ul id="catalogList" class="catalog"></ul>
+            <p id="emptyText" class="empty">Каталог пуст.</p>
+        </section>
+
+        <div id="statusBox" class="status" aria-live="polite"></div>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Система заказов столовой (Лабораторная работа №10)</title>
+    <link rel="stylesheet" href="./styles/style.css">
+</head>
+<body>
+    <div class="app-container">
+        <h2>🍽️ Система заказов столовой</h2>
+
+        <div class="content-grid">
+            <!-- Меню блюд -->
+            <div class="section">
+                <h3>Меню столовой</h3>
+                <div id="menuList" class="menu-grid"></div>
+            </div>
+
+            <!-- Корзина / Текущий заказ -->
+            <div class="section order-section">
+                <h3>Ваш заказ</h3>
+                <ul id="orderList" class="order-list">
+                    <li class="empty-msg">Корзина пуста</li>
+                </ul>
+                
+                <div class="order-summary">
+                    <p>Сумма: <span id="subtotal">0 ₸</span></p>
+                    <p>Скидка (бонус): <span id="discount">0 ₸</span></p>
+                    <h4>Итого к оплате: <span id="total">0 ₸</span></h4>
+                </div>
+
+                <button id="checkoutBtn" class="primary-btn" disabled>Оформить заказ</button>
+                <div id="orderStatus" class="status-msg">Статус: Ожидание выбора</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Точка входа ES-модуля -->
+    <script type="module" src="./src/main.js"></script>
+</body>
+</html>

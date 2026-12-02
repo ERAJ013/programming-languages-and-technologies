@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Вариант 16 — Планировщик задач</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="app">
+        <h1>Планировщик задач</h1>
+        <p class="meta">Вариант №16 • Две очереди (срочная и обычная, FIFO) • Якубов Исмоил, ИС 25-22</p>
+
+        <section class="panel">
+            <h2>Добавить задачу</h2>
+            <div class="row">
+                <input type="text" id="taskTitle" placeholder="Название задачи...">
+                <select id="taskPriority">
+                    <option value="normal">Обычная</option>
+                    <option value="urgent">Срочная</option>
+                </select>
+                <button type="button" id="addTaskBtn">Добавить</button>
+            </div>
+        </section>
+
+        <section class="panel">
+            <h2>Обслуживание очереди</h2>
+            <div class="actions">
+                <button type="button" id="runNextBtn" class="primary-action">Выполнить следующую задачу</button>
+                <button type="button" id="resetDemoBtn" class="ghost">Сбросить демо-данные</button>
+            </div>
+            <p class="hint">Приоритет: сначала задачи из срочной очереди (FIFO), затем из обычной (FIFO).</p>
+        </section>
+
+        <div class="grid">
+            <section class="panel urgent-panel">
+                <div class="panel-head">
+                    <h2>Срочная очередь</h2>
+                    <span id="urgentCount" class="badge urgent-badge">0</span>
+                </div>
+                <ul id="urgentList" class="task-list"></ul>
+                <p id="emptyUrgent" class="empty">Срочных задач нет.</p>
+            </section>
+
+            <section class="panel normal-panel">
+                <div class="panel-head">
+                    <h2>Обычная очередь</h2>
+                    <span id="normalCount" class="badge normal-badge">0</span>
+                </div>
+                <ul id="normalList" class="task-list"></ul>
+                <p id="emptyNormal" class="empty">Обычных задач нет.</p>
+            </section>
+        </div>
+
+        <section class="panel">
+            <div class="panel-head">
+                <h2>Выполненные задачи</h2>
+                <span id="doneCount" class="badge done-badge">0</span>
+            </div>
+            <ul id="doneList" class="done-list"></ul>
+            <p id="emptyDone" class="empty">Пока ничего не выполнено.</p>
+        </section>
+
+        <div id="statusBox" class="status" aria-live="polite"></div>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>
