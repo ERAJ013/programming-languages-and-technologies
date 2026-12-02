@@ -1,0 +1,151 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f6f9;
+    color: #1e293b;
+    padding: 32px 16px;
+}
+
+.app {
+    max-width: 620px;
+    margin: 0 auto;
+}
+
+h1 {
+    font-size: 26px;
+    margin-bottom: 6px;
+}
+
+.meta {
+    font-size: 13px;
+    color: #64748b;
+    margin-bottom: 20px;
+}
+
+.panel {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    padding: 18px;
+    margin-bottom: 16px;
+}
+
+.panel h2 {
+    font-size: 16px;
+    margin-bottom: 12px;
+}
+
+.panel-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 12px;
+}
+
+.panel-head h2 {
+    margin-bottom: 0;
+}
+
+.badge {
+    background: #e0f2fe;
+    color: #0369a1;
+    font-size: 12px;
+    font-weight: bold;
+    padding: 4px 10px;
+    border-radius: 999px;
+}
+
+.row {
+    display: flex;
+    gap: 10px;
+}
+
+input {
+    flex: 1;
+    padding: 10px 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    font-size: 14px;
+}
+
+input:focus {
+    outline: none;
+    border-color: #0284c7;
+}
+
+button {
+    padding: 10px 16px;
+    border: none;
+    border-radius: 8px;
+    background: #0284c7;
+    color: #ffffff;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #0369a1;
+}
+
+button.ghost {
+    background: #e2e8f0;
+    color: #334155;
+}
+
+button.ghost:hover {
+    background: #cbd5e1;
+}
+
+.catalog {
+    list-style: none;
+}
+
+.catalog li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 0;
+    border-bottom: 1px solid #f1f5f9;
+}
+
+.catalog li:last-child {
+    border-bottom: none;
+}
+
+.del-btn {
+    background: #fee2e2;
+    color: #b91c1c;
+    padding: 6px 12px;
+    font-size: 13px;
+}
+
+.del-btn:hover {
+    background: #fecaca;
+}
+
+.empty {
+    color: #94a3b8;
+    font-size: 14px;
+    text-align: center;
+    padding: 12px 0;
+    display: none;
+}
+
+.status {
+    margin-top: 10px;
+    padding: 10px 14px;
+    border-radius: 8px;
+    background: #0f172a;
+    color: #f8fafc;
+    font-size: 13px;
+    display: none;
+}
+
+.status.visible {
+    display: block;
+}

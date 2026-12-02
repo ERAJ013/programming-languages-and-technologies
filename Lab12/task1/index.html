@@ -1,0 +1,108 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Электронная библиотека — личный кабинет читателя">
+    <title>Электронная библиотека</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="app.js" defer></script>
+</head>
+<body>
+    <header class="header">
+        <div class="container header-content">
+            <a href="#" class="logo">📚 BookSpace</a>
+            <span class="header-label">Электронная библиотека</span>
+        </div>
+    </header>
+
+    <main class="container main">
+        <section class="login-card" id="loginSection">
+            <div class="card-icon">📖</div>
+            <h1>Добро пожаловать!</h1>
+            <p class="subtitle">Войдите в электронную библиотеку</p>
+
+            <form id="loginForm">
+                <div class="form-group">
+                    <label for="username">Логин</label>
+                    <input
+                        type="text"
+                        id="username"
+                        name="username"
+                        placeholder="Введите логин"
+                        autocomplete="username"
+                        required
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="password">Пароль</label>
+                    <input
+                        type="password"
+                        id="password"
+                        name="password"
+                        placeholder="Введите пароль"
+                        autocomplete="current-password"
+                        required
+                    >
+                </div>
+
+                <p class="message" id="loginMessage" role="alert"></p>
+
+                <button type="submit" class="btn btn-primary" id="loginButton">
+                    Войти в аккаунт
+                </button>
+            </form>
+
+            <div class="demo-info">
+                <strong>Учебный проект</strong>
+                <p>Используйте тестовую учётную запись, предоставленную для демонстрации.</p>
+            </div>
+        </section>
+
+        <section class="profile-card hidden" id="profileSection">
+            <div class="profile-header">
+                <div class="avatar">👤</div>
+                <div>
+                    <span class="status">● Вы вошли в систему</span>
+                    <h1 id="profileName">Пользователь</h1>
+                    <p id="profileEmail"></p>
+                </div>
+            </div>
+
+            <div class="profile-details">
+                <h2>Мой профиль</h2>
+                <div class="detail-row">
+                    <span>Имя пользователя</span>
+                    <strong id="profileUsername"></strong>
+                </div>
+                <div class="detail-row">
+                    <span>Роль</span>
+                    <strong id="profileRole"></strong>
+                </div>
+                <div class="detail-row">
+                    <span>Статус</span>
+                    <strong class="active-status">Активен</strong>
+                </div>
+            </div>
+
+            <div class="library-info">
+                <h2>📚 Электронная библиотека</h2>
+                <p>Добро пожаловать! Теперь вы можете пользоваться личным кабинетом читателя.</p>
+            </div>
+
+            <p class="message" id="profileMessage" role="status"></p>
+
+            <button type="button" class="btn btn-logout" id="logoutButton">
+                Выйти из аккаунта
+            </button>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>Лабораторная работа №12 | Аутентификация и работа с сессиями</p>
+        <p>Дисциплина: Языки и технология программирования</p>
+    </footer>
+</body>
+</html>
